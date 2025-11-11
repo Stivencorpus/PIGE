@@ -1,0 +1,146 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nombre": "Administrador del Sistema",
+      "email": "admin@pige.edu.co",
+      "password": "admin123",
+      "rol": "administrador",
+      "fechaRegistro": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Juan Pérez - Docente",
+      "email": "docente@pige.edu.co",
+      "password": "docente123",
+      "rol": "docente",
+      "fechaRegistro": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "nombre": "María González - Padre",
+      "email": "padre@pige.edu.co",
+      "password": "padre123",
+      "rol": "padre_familia",
+      "fechaRegistro": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "nombre": "Carlos Ramírez - Estudiante",
+      "email": "estudiante@pige.edu.co",
+      "password": "estudiante123",
+      "rol": "estudiante",
+      "fechaRegistro": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "2025-001",
+      "nombre": "María González",
+      "grado": "Grado 5",
+      "promedio": 4.6,
+      "asistencia": 95,
+      "estado": "Activo",
+      "fechaNacimiento": "2014-03-15",
+      "direccion": "Calle 123, Vereda La Capilla",
+      "telefono": "3001234567",
+      "nombreContacto": "Ana González",
+      "telefonoContacto": "3007654321"
+    },
+    {
+      "id": "2025-002",
+      "nombre": "Carlos Ramírez",
+      "grado": "Grado 5",
+      "promedio": 4.2,
+      "asistencia": 92,
+      "estado": "Activo",
+      "fechaNacimiento": "2014-07-22",
+      "direccion": "Carrera 45 #67-89",
+      "telefono": "3002345678",
+      "nombreContacto": "Laura Ramírez",
+      "telefonoContacto": "3008765432"
+    },
+    {
+      "id": "2025-003",
+      "nombre": "Ana López",
+      "grado": "Grado 4",
+      "promedio": 4.8,
+      "asistencia": 98,
+      "estado": "Activo",
+      "fechaNacimiento": "2015-05-10",
+      "direccion": "Avenida Principal 789",
+      "telefono": "3003456789",
+      "nombreContacto": "Pedro López",
+      "telefonoContacto": "3009876543"
+    }
+  ],
+  "grades": [
+    {
+      "id": 1,
+      "studentId": "2025-001",
+      "studentName": "María González",
+      "subject": "Matemáticas",
+      "period": "2024-1",
+      "grade": 4.5,
+      "date": "2024-10-15",
+      "tipoEvaluacion": "Examen Parcial",
+      "observaciones": "Excelente desempeño"
+    },
+    {
+      "id": 2,
+      "studentId": "2025-001",
+      "studentName": "María González",
+      "subject": "Ciencias",
+      "period": "2024-1",
+      "grade": 4.7,
+      "date": "2024-10-18",
+      "tipoEvaluacion": "Laboratorio",
+      "observaciones": "Muy buen trabajo práctico"
+    },
+    {
+      "id": 3,
+      "studentId": "2025-002",
+      "studentName": "Carlos Ramírez",
+      "subject": "Matemáticas",
+      "period": "2024-1",
+      "grade": 4.2,
+      "date": "2024-10-16",
+      "tipoEvaluacion": "Examen Parcial",
+      "observaciones": "Buen desempeño"
+    }
+  ],
+  "syllabus": [
+    {
+      "id": 1,
+      "subject": "Matemáticas",
+      "grade": "Grado 5",
+      "teacher": "Juan Pérez",
+      "units": ["Números y operaciones", "Geometría y medida", "Estadística y probabilidad"],
+      "descripcion": "Curso de matemáticas para quinto grado",
+      "fechaPublicacion": "2024-01-15T00:00:00.000Z",
+      "activo": true
+    },
+    {
+      "id": 2,
+      "subject": "Ciencias",
+      "grade": "Grado 5", 
+      "teacher": "María Rodríguez",
+      "units": ["Seres vivos", "Materia y energía", "Tierra y universo"],
+      "descripcion": "Curso de ciencias naturales para quinto grado",
+      "fechaPublicacion": "2024-01-15T00:00:00.000Z",
+      "activo": true
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "from": "Sistema PIGE",
+      "to": "all",
+      "subject": "Bienvenido a PIGE",
+      "content": "Bienvenido a la Plataforma Integrada de Gestión Escolar. Esperamos que disfrute usando nuestro sistema.",
+      "date": "2024-01-01",
+      "unread": true
+    }
+  ],
+  "attendance": []
+}

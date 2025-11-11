@@ -1,0 +1,77 @@
+/* -- 1. Estilos Globales y Estructura del Panel -- */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    background-color: #e9ecef; /* Fondo claro para contraste */
+    margin: 0;
+    padding: 0;
+}
+.pige-panel { 
+    max-width: 1200px; 
+    margin: 40px auto; 
+    padding: 30px; 
+    background-color: white; 
+    border-radius: 12px; 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); 
+}
+.header { 
+    border-bottom: 3px solid #007bff; 
+    padding-bottom: 15px; 
+    margin-bottom: 30px; 
+}
+h1 { color: #007bff; font-weight: 600; }
+p { color: #6c757d; }
+
+/* -- 2. Estilos de la Cuadrícula de Botones -- */
+.btn-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+    gap: 25px; 
+    margin-top: 20px; 
+}
+
+/* -- 3. Estilos de Botones Funcionales (Clase PIGE Base) -- */
+.pige-btn {
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center;
+    padding: 25px 15px; 
+    border-radius: 10px; 
+    text-decoration: none; 
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); 
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.pige-btn:hover { 
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.icon { 
+    font-size: 3em; 
+    margin-bottom: 15px; 
+}
+
+/* -- 4. Colores por Rol (Garantizando el estilo sin dañar el diseño) -- */
+
+/* ADMINISTRADOR */
+.role-admin { background-color: #dc3545; } /* Rojo/Peligro */
+/* DOCENTE */
+.role-docente { background-color: #ffc107; color: #333; } /* Amarillo/Advertencia */
+/* ESTUDIANTE */
+.role-estudiante { background-color: #007bff; } /* Azul/Primario */
+/* PADRE DE FAMILIA */
+.role-padre { background-color: #28a745; } /* Verde/Éxito */
+
+
+/* -- 5. Estilos de Simulación (Para los botones de prueba) -- */
+.simulacion-botones { margin-bottom: 20px; padding: 10px; border: 1px dashed #ccc; border-radius: 5px; }
+.sim-btn { 
+    padding: 8px 15px; margin: 5px; border: none; border-radius: 5px; cursor: pointer; color: white;
+    font-weight: bold; transition: background-color 0.2s;
+}
+.sim-admin { background-color: #dc3545; }
+.sim-docente { background-color: #ffc107; color: #333; }
+.sim-estudiante { background-color: #007bff; }
+.sim-padre { background-color: #28a745; }

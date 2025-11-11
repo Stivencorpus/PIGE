@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIGE - Plataforma Integrada de Gestión Escolar</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="pige-panel">
+        <div class="header">
+            <h1 id="panel-titulo">PIGE - Panel Principal</h1>
+            <p>Bienvenido al sistema. Utiliza los botones inferiores para simular el inicio de sesión.</p>
+        </div>
+
+        <div class="simulacion-botones">
+            <p><strong>Simular Inicio de Sesión:</strong></p>
+            <button class="sim-btn sim-admin" onclick="simularLogin('ADMIN')">Administrador</button>
+            <button class="sim-btn sim-docente" onclick="simularLogin('DOCENTE')">Docente</button>
+            <button class="sim-btn sim-estudiante" onclick="simularLogin('ESTUDIANTE')">Estudiante</button>
+            <button class="sim-btn sim-padre" onclick="simularLogin('PADRE')">Padre de Familia</button>
+        </div>
+        
+        <hr>
+
+        <div id="panel-botones" class="btn-grid">
+            <p>Selecciona un rol para cargar el panel correspondiente.</p>
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIGE - Iniciar Sesión</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+    <div class="auth-background">
+        <div class="auth-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        
+        <div class="auth-container">
+            <div class="auth-card">
+                <!-- Header -->
+                <div class="auth-header">
+                    <div class="logo-container">
+                        <div class="logo-icon">
+                            <img src="img/logo.png" alt="PIGE Logo" class="logo-image-auth">
+                        </div>
+                        <div class="logo-text">
+                            <h1>PIGE</h1>
+                            <p>Plataforma Integrada de Gestión Escolar</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- El resto del código permanece igual -->
+                <!-- ... -->
+                <!-- Form -->
+                <form id="loginForm" class="auth-form" onsubmit="handleLogin(event)">
+                    <div class="form-group">
+                        <label for="loginEmail">Correo Electrónico</label>
+                        <div class="input-with-icon">
+                            <span class="input-icon">📧</span>
+                            <input type="email" id="loginEmail" required placeholder="usuario@ejemplo.com">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Contraseña</label>
+                        <div class="input-with-icon">
+                            <span class="input-icon">🔒</span>
+                            <input type="password" id="loginPassword" required placeholder="••••••••">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginRole">Tipo de Usuario</label>
+                        <div class="input-with-icon">
+                            <span class="input-icon">👤</span>
+                            <select id="loginRole" required>
+                                <option value="">Selecciona tu rol</option>
+                                <option value="administrador">Administrador</option>
+                                <option value="docente">Docente</option>
+                                <option value="estudiante">Estudiante</option>
+                                <option value="padre_familia">Padre de Familia</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div id="loginMessage" class="message-box" style="display: none;"></div>
+
+                    <button type="submit" class="btn-auth-primary">
+                        <span>Iniciar Sesión</span>
+                    </button>
+                </form>
+
+                <div class="auth-footer">
+                    <p>¿No tienes cuenta? <a href="registro.html" class="auth-link">Regístrate aquí</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/database.js"></script>
+    <script src="js/script.js"></script>
+    
+    <script>
+        // Verificar si ya está autenticado
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🔐 Página de login cargada');
+            if (localStorage.getItem('currentUser')) {
+                console.log('✅ Usuario ya autenticado, redirigiendo...');
+                window.location.href = 'index.html';
+            }
+        });
+    </script>
+</body>
+</html>
